@@ -1,0 +1,68 @@
+# Sensitive files
+.env
+.env.local
+**/.env
+**/.env.*
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+.vercel/
+.next/
+out/
+
+# Cache
+.cache/
+*.cache
+.hardhat/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cursor rules
+.cursor/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+
+# FHEVM temp
+fhevmTemp/
+fhevm-hardhat-template/fhevmTemp/
+
+# Testing
+.nyc_output/
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+.lighthouseci/
